@@ -1,4 +1,4 @@
-# BirdSight — Bird Species Classification with Explainable AI
+# BirdSight: Bird Species Classification with Explainable AI
 
 BirdSight is a web application for fine-grained bird species classification across **200 species** ([CUB-200-2011](https://www.vision.caltech.edu/datasets/cub_200_2011/)), pairing a fine-tuned **Swin-S** Vision Transformer with **LayerCAM** visual explanations to highlight the plumage, head, and wing features driving each prediction.
 
